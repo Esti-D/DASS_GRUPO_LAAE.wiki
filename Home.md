@@ -31,6 +31,15 @@ Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull
 - **Correctitud:** Todos los tests pasan en **GitHub Actions**
 - **Legibilidad:** Se usaron nombres descriptivos y `@DisplayName`
 
+## ⏳ Esfuerzo invertido
+| **Actividad** | **Tiempo Estimado** |
+|-------------|------------------|
+| Configuración de entorno | 1h |
+| Implementación de pruebas | 3h |
+| Revisión de código | 2h |
+| Documentación y Wiki | 1.5h |
+**Total:** 7.5 horas por colaborador.
+
 ## 🐞 Número de fallos encontrados 
 - **Errores detectados:** 2  
 - **Correcciones realizadas:** Ajuste en la lógica de `acquire()` y `release()`.
