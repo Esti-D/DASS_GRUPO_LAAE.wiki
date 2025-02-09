@@ -1,4 +1,4 @@
-/// BORRADOR DEL INFORME ///
+# /// BORRADOR DEL INFORME /// 
 # 📄 Informe de Cobertura y Pruebas - Pool Object
 
 ## 📌 Objetivos
