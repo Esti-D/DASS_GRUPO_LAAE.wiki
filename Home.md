@@ -19,9 +19,12 @@ https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar 
 ✅ Se ha realizado trabajo en equipo distribuyendo las pruebas de la siguiente manera:
 | **Colaborador** | **Prueba Implementada** |
 |---------------|----------------------|
-| @Luis Ignacio de Luna | `testGetInstance()` |
+| @Adrian Zamora | `testGetInstance()` |
 | @Ahmad Marie Pascual | `testAcquireReusable()` |
-| @Adrian Zamora | `testReleaseReusable()` |
+| @Luis Ignacio de Luna | `testReleaseReusable()` |
+| @Ahmad Marie Pascual | Ampliación `testReleaseReusable()` |
+| @Adrian Zamora | `clase TestReusable()` |
+| @Estíbalitz Díez | `Workflows` |
 
 Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull Requests` y siguió buenas prácticas de desarrollo colaborativo.
 
