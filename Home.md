@@ -1,4 +1,3 @@
-# /// BORRADOR DEL INFORME /// 
 # 📄 Informe de Cobertura y Pruebas - Pool Object
 
 ## 📌 Objetivos
@@ -22,8 +21,8 @@ https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar 
 | @Adrian Zamora | `testGetInstance()` |
 | @Ahmad Marie Pascual | `testAcquireReusable()` |
 | @Luis Ignacio de Luna | `testReleaseReusable()` |
-| @Ahmad Marie Pascual | Ampliación `testReleaseReusable()` |
-| @Adrian Zamora | `clase TestReusable()` |
+| @Ahmad Marie Pascual | Modificación `testReleaseReusable()` |
+| @Adrian Zamora | `clase ReusableTest()` |
 | @Estíbalitz Díez | `Workflows` |
 
 Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull Requests` y siguió buenas prácticas de desarrollo colaborativo.
@@ -44,8 +43,8 @@ Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull
 **Total:** 7.5 horas por colaborador.
 
 ## 🐞 Número de fallos encontrados 
-- **Errores detectados:** 2  
-- **Correcciones realizadas:** Ajuste en la lógica de `acquire()` y `release()`.
+- **Errores detectados:** 3  
+- **Correcciones realizadas:** Ajuste en la lógica de `testRealeseReusable()', `classe ReusableTest()` y 'Workflows'.
 
 ## 🔄 Integración Continua
 🔹 Se utilizó **GitHub Actions** para correr los tests en cada `commit`.  
