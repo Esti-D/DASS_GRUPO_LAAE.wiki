@@ -26,6 +26,9 @@ https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar 
 | @Estíbalitz Díez | `Workflows` |
 
 Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull Requests` y siguió buenas prácticas de desarrollo colaborativo.
+- Nº issues: [5 closed](https://github.com/Esti-D/DASS_GRUPO_LAAE/issues?q=is%3Aissue%20state%3Aclosed)
+- Nº pull request: [5](https://github.com/Esti-D/DASS_GRUPO_LAAE/pulls?q=is%3Apr+is%3Aclosed)
+- insights - Constributors: [enlace gráfica](https://github.com/Esti-D/DASS_GRUPO_LAAE/graphs/contributors?from=23%2F11%2F2024)
 
 ## 🔍 Calidad de las pruebas
 📌 **Criterios de calidad**:
@@ -44,12 +47,14 @@ Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull
 
 ## 🐞 Número de fallos encontrados 
 - **Errores detectados:** 3  
-- **Correcciones realizadas:** Ajuste en la lógica de `testRealeseReusable()', `classe ReusableTest()` y 'Workflows'.
+- **Correcciones realizadas:** Ajuste en la lógica de: ['testRealeseReusable'](https://github.com/Esti-D/DASS_GRUPO_LAAE/issues/7), ['classe ReusableTest()'](https://github.com/Esti-D/DASS_GRUPO_LAAE/issues/8) y ['Workflows'](https://github.com/Esti-D/DASS_GRUPO_LAAE/actions).
 
 ## 🔄 Integración Continua
 🔹 Se utilizó **GitHub Actions** para correr los tests en cada `commit`.  
-🔹 **Codecov** generó reportes de cobertura automáticamente.  
-🔹 No hubo fallos en la ejecución de `JUnit`.
+🔹 **[Codecov](https://app.codecov.io/gh/Esti-D/DASS_GRUPO_LAAE)** generó reportes de cobertura automáticamente.  
+🔹 No hubo fallos en la ejecución de `JUnit`. 
+[(1)](https://github.com/Esti-/DASS_GRUPO_LAAE/blob/master/src/test/java/ubu/gii/dass/c01/ReusablePoolTest.java)   [(2)](https://github.com/Esti-D/DASS_GRUPO_LAAE/blob/master/src/test/java/ubu/gii/dass/c01/ReusableTest.java)
 
 ## 📌 Conclusión
 El proyecto cumplió los objetivos, asegurando la calidad del código con **pruebas unitarias bien estructuradas** y una **colaboración eficiente** en GitHub. 
+[Insights : Pulse](https://github.com/Esti-D/DASS_GRUPO_LAAE/pulse/monthly)
