@@ -45,12 +45,18 @@ Cada colaborador trabajó en una **rama separada**, subió sus cambios con `Pull
 | Documentación y Wiki | 1.5h |
 **Total:** 7.5 horas por colaborador.
 
+Número de commits por colaborador
+
+![image](https://github.com/user-attachments/assets/8675d01e-3e9c-4e78-9855-0db2ef1dccef)
+
+
 ## 🐞 Número de fallos encontrados 
 - **Errores detectados:** 3  
 - **Correcciones realizadas:** Ajuste en la lógica de: ['testRealeseReusable'](https://github.com/Esti-D/DASS_GRUPO_LAAE/issues/7), ['classe ReusableTest()'](https://github.com/Esti-D/DASS_GRUPO_LAAE/issues/8) y ['Workflows'](https://github.com/Esti-D/DASS_GRUPO_LAAE/actions).
 
 ## 🔄 Integración Continua
-🔹 Se utilizó **GitHub Actions** para correr los tests en cada `commit`.  
+🔹 Se utilizó <strong>GitHub Actions</strong> para correr los tests en cada <a href="https://github.com/Esti-D/DASS_GRUPO_LAAE/actions">commit</a>.
+
 🔹 **[Codecov](https://app.codecov.io/gh/Esti-D/DASS_GRUPO_LAAE)** generó reportes de cobertura automáticamente.  
 🔹 No hubo fallos en la ejecución de `JUnit`. 
 [(1)](https://github.com/Esti-/DASS_GRUPO_LAAE/blob/master/src/test/java/ubu/gii/dass/c01/ReusablePoolTest.java)   [(2)](https://github.com/Esti-D/DASS_GRUPO_LAAE/blob/master/src/test/java/ubu/gii/dass/c01/ReusableTest.java)
